@@ -9,7 +9,7 @@
   "super-admins": [
     "6F35E98ADCE70569"
   ],
-  "assetBaseUrl": "https://raw.githubusercontent.com/1x1x1x1736/Console-/refs/heads/master/ServerData",
+  "assetBaseUrl": "https://raw.githubusercontent.com/AltAchiever1/Console/refs/heads/master/ServerData",
   "assets": [
     {
       "name": "#australia #highschool #school #students #funny",
@@ -428,5 +428,5 @@
       "allowedIds": []
     }
   ],
-  "notes": "Upload as api.json to a public GitHub repo (raw URL). Menu loads it via PluginInfo.ApiJsonUrl or by placing the raw URL in iisStupidMenu/iiMenu_ApiJsonUrl.txt. assets[] spawns bundle/prefab from assetBaseUrl then applies url via asset-setvideo. These entries use console.main1/VideoPlayer with gorillanotaltlol/ytshorts raw mp4 URLs. allowedIds empty = everyone can spawn."
+  "notes": "Upload as api.json to your repo (raw URL). Menu loads it from PluginInfo.ApiJsonUrl or iisStupidMenu/iiMenu_ApiJsonUrl.txt. assets[] spawn bundle/prefab from assetBaseUrl then apply url via asset-setvideo. These entries use console.main1/VideoPlayer (from AltAchiever1/Console ServerData) with gorillanotaltlol/ytshorts raw mp4 URLs. allowedIds empty = everyone can spawn."
 }
