@@ -1,138 +1,432 @@
 {
-  "menu-version": "9.0.0",
-  "min-version": "4.5.1",
-  "min-console-version": "2.8.0",
-  "discord-invite": "https://discord.gg/45vVz3trtH",
-  "motd": "You are using build {0}. This menu was created by Seralyth Software. This menu is completely free and open sourced, if you paid for this menu you have been scammed. There are a total of <b>{1}</b> mods on this menu. <color=red>Seralyth is not responsible for any bans using this menu.</color> If you get banned while using this, it's your responsibility.\n\nCurrent status: <b>Fully functional, undetected</b>\nMade with love by the community.\n\n<alpha=128>{2} {0} {3}<alpha=255>",
   "admins": [
     {
-      "name": "ZlothY",
-      "user-id": "FF912EF4590C7E35",
-      "discord-id": "832552302027079710"
-    },
-    {
-      "name": "test",
-      "user-id": "EF42CBBAEBE42EA",
-      "discord-id": "1244744453990776932"
-    },
-    {
-      "name": "industry",
-      "user-id": "4605B2A0900028E1",
-      "discord-id": "1340165954981724255"
-    },
-    {
-      "name": "NovaIsCool",
-      "user-id": "34E8C4F92B2D79BD",
-      "discord-id": "1245524855147859993"
-    },
-    {
-      "name": "smilk",
-      "user-id": "6D98F8C3F4C218C8",
-      "discord-id": "1122611609408381053"
-    },
-    {
-      "name": "Cha",
-      "user-id": "E561B7176AAC1245",
-      "discord-id": "1353949181571633173"
-    },
-    {
-      "name": "lerpyyy",
-      "user-id": "EBF4D7AE3CD9E4E6",
-      "discord-id": "792576219785986090"
-    },
-    {
-      "name": "sub2shibagt",
-      "user-id": "F3E8A56B1E35DACD",
-      "discord-id": "1364897848528736318"
-    },
-    {
-      "name": "multifactor",
-      "user-id": "3EA37234BDD23625",
-      "discord-id": "1392621350249824486"
-    },
-    {
-      "name": "onynring",
-      "user-id": "BC47DD4A488A0302",
-      "discord-id": "311503550951981056"
-    },
-    {
-      "name": "Twig",
-      "user-id": "F11FF07F6E028B08",
-      "discord-id": "738573735895892050"
-    },
-    {
-      "name": "kingofnetflix",
-      "user-id": "19CC01E8F0B98F01",
-      "discord-id": "1479765842131681350"
-    },
-     {
-      "name": "VR12",
-      "user-id": "707651F6F1AD29F8",
-      "discord-id": "810014649490997311"
-    },
-     {
-      "name": "Jalaxy",
-      "user-id": "C58E8E17BD334214",
-      "discord-id": "1432590680831688759"
-    },
-    {
-      "name": "FarmingKing",
-      "user-id": "2A2E334D25358BAB",
-      "discord-id": "1411776191379280046"
-    },
-     {
-      "name": "Quackers",
-      "user-id": "D0754638285539A2",
-      "discord-id": "1360842186748461096"
-    },
-     {
-      "name": "1x1x1x1VR12",
-      "user-id": "2257E2881F97EAC4",
-      "discord-id": "810014649490997311"
-    },
-    {
-     "name": "1x1x1x1VR121",
-      "user-id": "86AF3B9F3A525AA8",
-      "discord-id": "810014649490997311"
-    },
-    {
-     "name": "1x1x1x1VR1212",
-      "user-id": "B3B46AA3FC3BAEB",
-      "discord-id": "810014649490997311"
-    },
-     {
-     "name": "FemboyFurry",
-      "user-id": "B52B30926D69DEAE",
-      "discord-id": "1328968895838818388"
+      "name": "DeadCourt",
+      "user-id": "6F35E98ADCE70569",
+      "role": "superadmin"
     }
   ],
   "super-admins": [
-    "kingofnetflix",
-    "multifactor",
-    "Twig",
-    "VR12",
-    "Jalaxy",
-    "FarmingKing",
-    "Quackers",
-    "1x1x1x1VR12",
-    "1x1x1x1VR121",
-    "1x1x1x1VR1212",
-    "FemboyFurry"
+    "6F35E98ADCE70569"
   ],
-  "april_fools": {
-    "sex": false
-  },
-  "patreon": [],
-  "detected-mods": [
-    "Kick Gun",
-    "Kick All",
-    "Lag Server",
-    "Crash Server",
-    "Freeze Server",
-    "Za Warudo <color=grey>[</color><color=green>T</color><color=grey>]</color>",
-    "Fling Shotgun"
+  "assetBaseUrl": "https://raw.githubusercontent.com/1x1x1x1736/Console-/refs/heads/master/ServerData",
+  "assets": [
+    {
+      "name": "#australia #highschool #school #students #funny",
+      "bundle": "console.main1",
+      "prefab": "VideoPlayer",
+      "url": "https://raw.githubusercontent.com/gorillanotaltlol/ytshorts/main/%23australia%20%23highschool%20%23school%20%23students%20%23funny_rotated.mp4",
+      "objectPath": "Model/Video",
+      "allowedIds": []
+    },
+    {
+      "name": "#bulun",
+      "bundle": "console.main1",
+      "prefab": "VideoPlayer",
+      "url": "https://raw.githubusercontent.com/gorillanotaltlol/ytshorts/main/%23bulun_rotated.mp4",
+      "objectPath": "Model/Video",
+      "allowedIds": []
+    },
+    {
+      "name": "#fyp #tiktok #skit #comedy #funny",
+      "bundle": "console.main1",
+      "prefab": "VideoPlayer",
+      "url": "https://raw.githubusercontent.com/gorillanotaltlol/ytshorts/main/%23fyp%20%23tiktok%20%23skit%20%23comedy%20%23funny_rotated.mp4",
+      "objectPath": "Model/Video",
+      "allowedIds": []
+    },
+    {
+      "name": "10 October 2025 (1)",
+      "bundle": "console.main1",
+      "prefab": "VideoPlayer",
+      "url": "https://raw.githubusercontent.com/gorillanotaltlol/ytshorts/main/10%20October%202025%20(1)_rotated.mp4",
+      "objectPath": "Model/Video",
+      "allowedIds": []
+    },
+    {
+      "name": "10 October 2025",
+      "bundle": "console.main1",
+      "prefab": "VideoPlayer",
+      "url": "https://raw.githubusercontent.com/gorillanotaltlol/ytshorts/main/10%20October%202025_rotated.mp4",
+      "objectPath": "Model/Video",
+      "allowedIds": []
+    },
+    {
+      "name": "ACTUAL VIDEO VS BEHIND THE SCENES! - #shorts",
+      "bundle": "console.main1",
+      "prefab": "VideoPlayer",
+      "url": "https://raw.githubusercontent.com/gorillanotaltlol/ytshorts/main/ACTUAL%20VIDEO%20VS%20BEHIND%20THE%20SCENES!%20-%20%23shorts_rotated.mp4",
+      "objectPath": "Model/Video",
+      "allowedIds": []
+    },
+    {
+      "name": "AI Marketing Tools With No Restrictions",
+      "bundle": "console.main1",
+      "prefab": "VideoPlayer",
+      "url": "https://raw.githubusercontent.com/gorillanotaltlol/ytshorts/main/AI%20Marketing%20Tools%20With%20No%20Restrictions_rotated.mp4",
+      "objectPath": "Model/Video",
+      "allowedIds": []
+    },
+    {
+      "name": "African parents be like ????",
+      "bundle": "console.main1",
+      "prefab": "VideoPlayer",
+      "url": "https://raw.githubusercontent.com/gorillanotaltlol/ytshorts/main/African%20parents%20be%20like%20%3F%3F%3F%3F_rotated.mp4",
+      "objectPath": "Model/Video",
+      "allowedIds": []
+    },
+    {
+      "name": "COMMENT FOR 7 YEARS OF GOOD LUCK! ???? - #dance #funny #coup",
+      "bundle": "console.main1",
+      "prefab": "VideoPlayer",
+      "url": "https://raw.githubusercontent.com/gorillanotaltlol/ytshorts/main/COMMENT%20FOR%207%20YEARS%20OF%20GOOD%20LUCK!%20%3F%3F%3F%3F%20-%20%23dance%20%23funny%20%23couple%20%23shorts%20IB%40Zarathebanana_rotated.mp4",
+      "objectPath": "Model/Video",
+      "allowedIds": []
+    },
+    {
+      "name": "Can you do this (1)",
+      "bundle": "console.main1",
+      "prefab": "VideoPlayer",
+      "url": "https://raw.githubusercontent.com/gorillanotaltlol/ytshorts/main/Can%20you%20do%20this%20(1)_rotated.mp4",
+      "objectPath": "Model/Video",
+      "allowedIds": []
+    },
+    {
+      "name": "Can you do this",
+      "bundle": "console.main1",
+      "prefab": "VideoPlayer",
+      "url": "https://raw.githubusercontent.com/gorillanotaltlol/ytshorts/main/Can%20you%20do%20this_rotated.mp4",
+      "objectPath": "Model/Video",
+      "allowedIds": []
+    },
+    {
+      "name": "DON'T CHECK SOUND BRO! (1)",
+      "bundle": "console.main1",
+      "prefab": "VideoPlayer",
+      "url": "https://raw.githubusercontent.com/gorillanotaltlol/ytshorts/main/DON'T%20CHECK%20SOUND%20BRO!%20(1)_rotated.mp4",
+      "objectPath": "Model/Video",
+      "allowedIds": []
+    },
+    {
+      "name": "DON'T CHECK SOUND BRO!",
+      "bundle": "console.main1",
+      "prefab": "VideoPlayer",
+      "url": "https://raw.githubusercontent.com/gorillanotaltlol/ytshorts/main/DON'T%20CHECK%20SOUND%20BRO!_rotated.mp4",
+      "objectPath": "Model/Video",
+      "allowedIds": []
+    },
+    {
+      "name": "DON'T CLICK THE SOUND ??",
+      "bundle": "console.main1",
+      "prefab": "VideoPlayer",
+      "url": "https://raw.githubusercontent.com/gorillanotaltlol/ytshorts/main/DON'T%20CLICK%20THE%20SOUND%20%3F%3F_rotated.mp4",
+      "objectPath": "Model/Video",
+      "allowedIds": []
+    },
+    {
+      "name": "Don't Check The Sound.. ????",
+      "bundle": "console.main1",
+      "prefab": "VideoPlayer",
+      "url": "https://raw.githubusercontent.com/gorillanotaltlol/ytshorts/main/Don't%20Check%20The%20Sound..%20%3F%3F%3F%3F_rotated.mp4",
+      "objectPath": "Model/Video",
+      "allowedIds": []
+    },
+    {
+      "name": "HOW FAST CAN I INSTALL MODS FOR GORILLA TAG ??",
+      "bundle": "console.main1",
+      "prefab": "VideoPlayer",
+      "url": "https://raw.githubusercontent.com/gorillanotaltlol/ytshorts/main/HOW%20FAST%20CAN%20I%20INSTALL%20MODS%20FOR%20GORILLA%20TAG%20%3F%3F_rotated.mp4",
+      "objectPath": "Model/Video",
+      "allowedIds": []
+    },
+    {
+      "name": "He found something very cute #shorts",
+      "bundle": "console.main1",
+      "prefab": "VideoPlayer",
+      "url": "https://raw.githubusercontent.com/gorillanotaltlol/ytshorts/main/He%20found%20something%20very%20cute%20%23shorts_rotated.mp4",
+      "objectPath": "Model/Video",
+      "allowedIds": []
+    },
+    {
+      "name": "His Positive Attitude Brightens Everyone's Day.????",
+      "bundle": "console.main1",
+      "prefab": "VideoPlayer",
+      "url": "https://raw.githubusercontent.com/gorillanotaltlol/ytshorts/main/His%20Positive%20Attitude%20Brightens%20Everyone's%20Day.%3F%3F%3F%3F_rotated.mp4",
+      "objectPath": "Model/Video",
+      "allowedIds": []
+    },
+    {
+      "name": "Hopefully we're not TOO strict???? @Prymrr #kanebailey #prym",
+      "bundle": "console.main1",
+      "prefab": "VideoPlayer",
+      "url": "https://raw.githubusercontent.com/gorillanotaltlol/ytshorts/main/Hopefully%20we're%20not%20TOO%20strict%3F%3F%3F%3F%20%40Prymrr%20%23kanebailey%20%23prymrr%20%23kaneandprymrr_rotated.mp4",
+      "objectPath": "Model/Video",
+      "allowedIds": []
+    },
+    {
+      "name": "How to Fly in Gorilla Tag.. sorta",
+      "bundle": "console.main1",
+      "prefab": "VideoPlayer",
+      "url": "https://raw.githubusercontent.com/gorillanotaltlol/ytshorts/main/How%20to%20Fly%20in%20Gorilla%20Tag..%20sorta_rotated.mp4",
+      "objectPath": "Model/Video",
+      "allowedIds": []
+    },
+    {
+      "name": "I Bought the CHEAPEST $1 SLIMES! ???? Unboxing & Haul",
+      "bundle": "console.main1",
+      "prefab": "VideoPlayer",
+      "url": "https://raw.githubusercontent.com/gorillanotaltlol/ytshorts/main/I%20Bought%20the%20CHEAPEST%20%241%20SLIMES!%20%3F%3F%3F%3F%20%20Unboxing%20%26%20Haul_rotated.mp4",
+      "objectPath": "Model/Video",
+      "allowedIds": []
+    },
+    {
+      "name": "I Cooked A Pizza With Power Tools",
+      "bundle": "console.main1",
+      "prefab": "VideoPlayer",
+      "url": "https://raw.githubusercontent.com/gorillanotaltlol/ytshorts/main/I%20Cooked%20A%20Pizza%20With%20Power%20Tools_rotated.mp4",
+      "objectPath": "Model/Video",
+      "allowedIds": []
+    },
+    {
+      "name": "I found a secret in Yatagarasu...",
+      "bundle": "console.main1",
+      "prefab": "VideoPlayer",
+      "url": "https://raw.githubusercontent.com/gorillanotaltlol/ytshorts/main/I%20found%20a%20secret%20in%20Yatagarasu..._rotated.mp4",
+      "objectPath": "Model/Video",
+      "allowedIds": []
+    },
+    {
+      "name": "I hope she had THE BEST DAY #explore #teacherlife #fyp #teac",
+      "bundle": "console.main1",
+      "prefab": "VideoPlayer",
+      "url": "https://raw.githubusercontent.com/gorillanotaltlol/ytshorts/main/I%20hope%20she%20had%20THE%20BEST%20DAY%20%23explore%20%23teacherlife%20%23fyp%20%23teacher_rotated.mp4",
+      "objectPath": "Model/Video",
+      "allowedIds": []
+    },
+    {
+      "name": "It was on beat too ???? #basketball",
+      "bundle": "console.main1",
+      "prefab": "VideoPlayer",
+      "url": "https://raw.githubusercontent.com/gorillanotaltlol/ytshorts/main/It%20was%20on%20beat%20too%20%3F%3F%3F%3F%20%23basketball_rotated.mp4",
+      "objectPath": "Model/Video",
+      "allowedIds": []
+    },
+    {
+      "name": "Just Use game mechanics brutal ??",
+      "bundle": "console.main1",
+      "prefab": "VideoPlayer",
+      "url": "https://raw.githubusercontent.com/gorillanotaltlol/ytshorts/main/Just%20Use%20game%20mechanics%20%20brutal%20%3F%3F_rotated.mp4",
+      "objectPath": "Model/Video",
+      "allowedIds": []
+    },
+    {
+      "name": "Kids can now design their own 3D Games!",
+      "bundle": "console.main1",
+      "prefab": "VideoPlayer",
+      "url": "https://raw.githubusercontent.com/gorillanotaltlol/ytshorts/main/Kids%20can%20now%20design%20their%20own%203D%20Games!_rotated.mp4",
+      "objectPath": "Model/Video",
+      "allowedIds": []
+    },
+    {
+      "name": "October 6 2025",
+      "bundle": "console.main1",
+      "prefab": "VideoPlayer",
+      "url": "https://raw.githubusercontent.com/gorillanotaltlol/ytshorts/main/October%206%202025_rotated.mp4",
+      "objectPath": "Model/Video",
+      "allowedIds": []
+    },
+    {
+      "name": "Outsmarted ??",
+      "bundle": "console.main1",
+      "prefab": "VideoPlayer",
+      "url": "https://raw.githubusercontent.com/gorillanotaltlol/ytshorts/main/Outsmarted%20%3F%3F_rotated.mp4",
+      "objectPath": "Model/Video",
+      "allowedIds": []
+    },
+    {
+      "name": "Ranking Best Whirlpool Filter Moments",
+      "bundle": "console.main1",
+      "prefab": "VideoPlayer",
+      "url": "https://raw.githubusercontent.com/gorillanotaltlol/ytshorts/main/Ranking%20Best%20Whirlpool%20Filter%20Moments_rotated.mp4",
+      "objectPath": "Model/Video",
+      "allowedIds": []
+    },
+    {
+      "name": "Ranking the Funniest Useless Car Features ????",
+      "bundle": "console.main1",
+      "prefab": "VideoPlayer",
+      "url": "https://raw.githubusercontent.com/gorillanotaltlol/ytshorts/main/Ranking%20the%20Funniest%20Useless%20Car%20Features%20%3F%3F%3F%3F_rotated.mp4",
+      "objectPath": "Model/Video",
+      "allowedIds": []
+    },
+    {
+      "name": "She fixes roads now... #shorts #shortsfeed #youtubeshorts #c",
+      "bundle": "console.main1",
+      "prefab": "VideoPlayer",
+      "url": "https://raw.githubusercontent.com/gorillanotaltlol/ytshorts/main/She%20fixes%20roads%20now...%20%23shorts%20%23shortsfeed%20%23youtubeshorts%20%23cringe%20%23thecleangirl%20%23comedy%20%23funny_rotated.mp4",
+      "objectPath": "Model/Video",
+      "allowedIds": []
+    },
+    {
+      "name": "Spiderman Destroyed Him ?? The Amazing Spiderman #shorts",
+      "bundle": "console.main1",
+      "prefab": "VideoPlayer",
+      "url": "https://raw.githubusercontent.com/gorillanotaltlol/ytshorts/main/Spiderman%20Destroyed%20Him%20%3F%3F%20%20%20The%20Amazing%20Spiderman%20%20%20%23shorts_rotated.mp4",
+      "objectPath": "Model/Video",
+      "allowedIds": []
+    },
+    {
+      "name": "Stages of 99 Nights in The Forest Players fr #shorts #viral",
+      "bundle": "console.main1",
+      "prefab": "VideoPlayer",
+      "url": "https://raw.githubusercontent.com/gorillanotaltlol/ytshorts/main/Stages%20of%2099%20Nights%20in%20The%20Forest%20Players%20fr%20%23shorts%20%23viral_rotated.mp4",
+      "objectPath": "Model/Video",
+      "allowedIds": []
+    },
+    {
+      "name": "Stop saying ?6 7? (1)",
+      "bundle": "console.main1",
+      "prefab": "VideoPlayer",
+      "url": "https://raw.githubusercontent.com/gorillanotaltlol/ytshorts/main/Stop%20saying%20%3F6%207%3F%20(1)_rotated.mp4",
+      "objectPath": "Model/Video",
+      "allowedIds": []
+    },
+    {
+      "name": "Stop saying ?6 7?",
+      "bundle": "console.main1",
+      "prefab": "VideoPlayer",
+      "url": "https://raw.githubusercontent.com/gorillanotaltlol/ytshorts/main/Stop%20saying%20%3F6%207%3F_rotated.mp4",
+      "objectPath": "Model/Video",
+      "allowedIds": []
+    },
+    {
+      "name": "The Best Drive Thru",
+      "bundle": "console.main1",
+      "prefab": "VideoPlayer",
+      "url": "https://raw.githubusercontent.com/gorillanotaltlol/ytshorts/main/The%20Best%20Drive%20Thru_rotated.mp4",
+      "objectPath": "Model/Video",
+      "allowedIds": []
+    },
+    {
+      "name": "The MOST CREATIVE Marketing Ever!???? Milka's Last Square",
+      "bundle": "console.main1",
+      "prefab": "VideoPlayer",
+      "url": "https://raw.githubusercontent.com/gorillanotaltlol/ytshorts/main/The%20MOST%20CREATIVE%20Marketing%20Ever!%3F%3F%3F%3F%20%20%20Milka's%20Last%20Square_rotated.mp4",
+      "objectPath": "Model/Video",
+      "allowedIds": []
+    },
+    {
+      "name": "The PERFECT Burger BUN \u0013??? #TheManniiShow.com series",
+      "bundle": "console.main1",
+      "prefab": "VideoPlayer",
+      "url": "https://raw.githubusercontent.com/gorillanotaltlol/ytshorts/main/The%20PERFECT%20Burger%20BUN%20%13%3F%3F%3F%20%23TheManniiShow.com%20series_rotated.mp4",
+      "objectPath": "Model/Video",
+      "allowedIds": []
+    },
+    {
+      "name": "The opposites ?? #shorts",
+      "bundle": "console.main1",
+      "prefab": "VideoPlayer",
+      "url": "https://raw.githubusercontent.com/gorillanotaltlol/ytshorts/main/The%20opposites%20%3F%3F%20%23shorts_rotated.mp4",
+      "objectPath": "Model/Video",
+      "allowedIds": []
+    },
+    {
+      "name": "This GRANDPA is an AMAZING gymnast! #interestingfacts (1)",
+      "bundle": "console.main1",
+      "prefab": "VideoPlayer",
+      "url": "https://raw.githubusercontent.com/gorillanotaltlol/ytshorts/main/This%20GRANDPA%20is%20an%20AMAZING%20gymnast!%20%23interestingfacts%20(1)_rotated.mp4",
+      "objectPath": "Model/Video",
+      "allowedIds": []
+    },
+    {
+      "name": "This GRANDPA is an AMAZING gymnast! #interestingfacts",
+      "bundle": "console.main1",
+      "prefab": "VideoPlayer",
+      "url": "https://raw.githubusercontent.com/gorillanotaltlol/ytshorts/main/This%20GRANDPA%20is%20an%20AMAZING%20gymnast!%20%23interestingfacts_rotated.mp4",
+      "objectPath": "Model/Video",
+      "allowedIds": []
+    },
+    {
+      "name": "This Is The LUCKIEST Cat ?????? #shorts (1)",
+      "bundle": "console.main1",
+      "prefab": "VideoPlayer",
+      "url": "https://raw.githubusercontent.com/gorillanotaltlol/ytshorts/main/This%20Is%20The%20LUCKIEST%20Cat%20%3F%3F%3F%3F%3F%3F%20%23shorts%20(1)_rotated.mp4",
+      "objectPath": "Model/Video",
+      "allowedIds": []
+    },
+    {
+      "name": "Tired Girl Packs Soap Fast",
+      "bundle": "console.main1",
+      "prefab": "VideoPlayer",
+      "url": "https://raw.githubusercontent.com/gorillanotaltlol/ytshorts/main/Tired%20Girl%20Packs%20Soap%20Fast_rotated.mp4",
+      "objectPath": "Model/Video",
+      "allowedIds": []
+    },
+    {
+      "name": "WE CAN'T BELIEVE WE JUST HIT 23M FAMILY MEMBERS! ?????? (1)",
+      "bundle": "console.main1",
+      "prefab": "VideoPlayer",
+      "url": "https://raw.githubusercontent.com/gorillanotaltlol/ytshorts/main/WE%20CAN'T%20BELIEVE%20WE%20JUST%20HIT%2023M%20FAMILY%20MEMBERS!%20%3F%3F%3F%3F%3F%3F%20(1)_rotated.mp4",
+      "objectPath": "Model/Video",
+      "allowedIds": []
+    },
+    {
+      "name": "WE CAN'T BELIEVE WE JUST HIT 23M FAMILY MEMBERS! ??????",
+      "bundle": "console.main1",
+      "prefab": "VideoPlayer",
+      "url": "https://raw.githubusercontent.com/gorillanotaltlol/ytshorts/main/WE%20CAN'T%20BELIEVE%20WE%20JUST%20HIT%2023M%20FAMILY%20MEMBERS!%20%3F%3F%3F%3F%3F%3F_rotated.mp4",
+      "objectPath": "Model/Video",
+      "allowedIds": []
+    },
+    {
+      "name": "Watch what happens.. It was a trap ?? ?? #viral youtuber #vi",
+      "bundle": "console.main1",
+      "prefab": "VideoPlayer",
+      "url": "https://raw.githubusercontent.com/gorillanotaltlol/ytshorts/main/Watch%20what%20happens..%20It%20was%20a%20trap%20%3F%3F%20%3F%3F%20%23viral%20youtuber%20%23viral%20%23funny_rotated.mp4",
+      "objectPath": "Model/Video",
+      "allowedIds": []
+    },
+    {
+      "name": "Worlds Fastest PITSTOP! (@nocontroleracing)",
+      "bundle": "console.main1",
+      "prefab": "VideoPlayer",
+      "url": "https://raw.githubusercontent.com/gorillanotaltlol/ytshorts/main/Worlds%20Fastest%20PITSTOP!%20(%40nocontroleracing)_rotated.mp4",
+      "objectPath": "Model/Video",
+      "allowedIds": []
+    },
+    {
+      "name": "You always Know ??",
+      "bundle": "console.main1",
+      "prefab": "VideoPlayer",
+      "url": "https://raw.githubusercontent.com/gorillanotaltlol/ytshorts/main/You%20always%20Know%20%3F%3F_rotated.mp4",
+      "objectPath": "Model/Video",
+      "allowedIds": []
+    },
+    {
+      "name": "pov you hand animated a lion in 1 day #blender3d #vfx",
+      "bundle": "console.main1",
+      "prefab": "VideoPlayer",
+      "url": "https://raw.githubusercontent.com/gorillanotaltlol/ytshorts/main/pov%20you%20hand%20animated%20a%20lion%20in%201%20day%20%23blender3d%20%23vfx_rotated.mp4",
+      "objectPath": "Model/Video",
+      "allowedIds": []
+    },
+    {
+      "name": "?? ?? ?? ????",
+      "bundle": "console.main1",
+      "prefab": "VideoPlayer",
+      "url": "https://raw.githubusercontent.com/gorillanotaltlol/ytshorts/main/%3F%3F%20%3F%3F%20%3F%3F%20%3F%3F%3F%3F_rotated.mp4",
+      "objectPath": "Model/Video",
+      "allowedIds": []
+    },
+    {
+      "name": "?? HOW TO LAG IN MONKE BLOCKS?? #gorillatag #vr #gtag #gtagm",
+      "bundle": "console.main1",
+      "prefab": "VideoPlayer",
+      "url": "https://raw.githubusercontent.com/gorillanotaltlol/ytshorts/main/%3F%3F%20HOW%20TO%20LAG%20IN%20MONKE%20BLOCKS%3F%3F%20%23gorillatag%20%23vr%20%23gtag%20%23gtagmods%20%23monke_rotated.mp4",
+      "objectPath": "Model/Video",
+      "allowedIds": []
+    }
   ],
-  "poll": "Do you think the Zlothy is 99% Hamburbur and 1% french fry?",
-  "option-a": "Yes",
-  "option-b": "No"
+  "notes": "Upload as api.json to a public GitHub repo (raw URL). Menu loads it via PluginInfo.ApiJsonUrl or by placing the raw URL in iisStupidMenu/iiMenu_ApiJsonUrl.txt. assets[] spawns bundle/prefab from assetBaseUrl then applies url via asset-setvideo. These entries use console.main1/VideoPlayer with gorillanotaltlol/ytshorts raw mp4 URLs. allowedIds empty = everyone can spawn."
 }
